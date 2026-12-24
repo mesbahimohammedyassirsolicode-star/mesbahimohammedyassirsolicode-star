@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040811,100:1a7a3c&height=180&section=header&text=Mohammed%20Yassir%20Mesbahi&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer%20%C2%B7%20Tangier%2C%20Morocco&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040811,100:1a7a3c&height=180&section=header&text=Mohammed%20Yassir%20Mesbahi&fontSize=36&fontColor=ffffff&fontAlignY=40" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=6FEA77&center=true&vCenter=true&width=620&lines=Engineering+ideas+into+intelligent+experiences;Full-Stack+%26+AI+Engineer;Founder+of+Aurasoli;Event+Leader+of+SOLIWAYS+2027" alt="Typing animation" />
 
